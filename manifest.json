@@ -1,0 +1,8 @@
+{
+  "name": "DomoWise \u2014 Smart Household & Family Budget",
+  "short_name": "DomoWise",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#2D5A47"
+}
